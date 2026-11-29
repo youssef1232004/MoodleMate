@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MoodleMate — مساعدك الذكي لإدارة ورفع امتحانات Moodle</title>
+  <meta name="description" content="MoodleMate تطبيق سطح مكتب عربي ذكي لأعضاء هيئة التدريس لإدارة منصة Moodle: إنشاء ورفع الامتحانات في دقيقة واحدة، تحويل Word وPDF بالذكاء الاصطناعي، وإدارة متكاملة لبنك الأسئلة." />
+  <meta property="og:title" content="MoodleMate — مساعدك الذكي لإدارة منصة Moodle" />
+  <meta property="og:description" content="وفّر وقتك ومجهودك: ارفع امتحاناتك، حوّل ملفات Word وPDF تلقائياً، ونظّم بنك الأسئلة بضغطة زر على Windows 10/11." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/screenshots/01_main_dashboard.png" />
+  <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <img src="assets/logo.png" alt="MoodleMate" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-name">MoodleMate</span>
+          <span class="brand-badge" id="nav-version">v1.0.0</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="#comparison">المقارنة</a>
+        <a href="#features">المميزات</a>
+        <a href="#screenshots">صور البرنامج</a>
+        <a href="#how-it-works">كيف يعمل</a>
+        <a href="#roadmap">قريباً</a>
+        <a href="#faq">الأسئلة الشائعة</a>
+        <a href="#contact">التواصل</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn-ghost btn-sm share-trigger" aria-label="مشاركة الرابط">
+          <span>📤</span> مشاركة
+        </button>
+        <a href="https://github.com/youssef1232004/MoodleMate/releases/latest" class="btn btn-primary btn-sm download-link">
+          ⬇ تحميل الآن
+        </a>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="القائمة">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="top">
+    <div class="hero-glow"></div>
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="pill-tag">
+          <span class="dot-live"></span>
+          إصدار <span id="hero-version">v1.0.0</span> • يدعم واجهة Moodle العربية والإنجليزية
+        </div>
+        <h1>
+          ارفع امتحاناتك وأدِر
+          <span class="text-gradient">منصة Moodle</span>
+          في دقائق بدل ساعات
+        </h1>
+        <p class="hero-desc">
+          <strong>MoodleMate</strong> هو مساعدك المكتبي السهل لغير التقنيين: سجّل دخولك بأمان في Chrome، حوّل ملفات Word وPDF تلقائياً، اضبط كل إعدادات الامتحان والدرجات، وأدِر بنك الأسئلة وتنظيف المكرر بضغطة زر واحدة.
+        </p>
+
+        <div class="hero-cta">
+          <a href="https://github.com/youssef1232004/MoodleMate/releases/latest" class="btn btn-success btn-lg download-link" id="hero-download-btn">
+            <span class="btn-icon">⬇</span>
+            <span class="btn-label">
+              <strong>تحميل MoodleMate مجاناً</strong>
+              <small id="hero-file-meta">Windows 10 / 11 (64-bit) • 45 MB</small>
+            </span>
+          </a>
+          <button type="button" class="btn btn-outline-light btn-lg share-trigger">
+            📤 مشاركة مع الزملاء
+          </button>
+        </div>
+
+        <div class="trust-bar">
+          <div class="trust-item">🔒 لا يخزّن كلمات المرور</div>
+          <div class="trust-item">⚡ لا يحتاج تثبيت Python</div>
+          <div class="trust-item">🔄 تحديثات تلقائية</div>
+          <div class="trust-item">🌐 عربي وإنجليزي</div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="window-mockup">
+          <div class="window-chrome">
+            <span class="win-dot red"></span>
+            <span class="win-dot yellow"></span>
+            <span class="win-dot green"></span>
+            <span class="win-title">MoodleMate — مساعدك الذكي لإدارة المنصة</span>
+          </div>
+          <img
+            src="assets/screenshots/01_main_dashboard.png"
+            alt="الواجهة الرئيسية لبرنامج MoodleMate"
+            class="hero-img zoomable"
+            loading="eager"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Realistic Time & Pain Comparison -->
+  <section class="section section-light" id="comparison">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">لماذا MoodleMate؟</span>
+        <h2>مقارنة واقعية: الرفع اليدوي على Moodle مقابل MoodleMate</h2>
+        <p>بدون مبالغة — هذا هو الفرق الفعلي الذي ستشعر به عند رفع امتحانات الميدتيرم والفاينال.</p>
+      </div>
+
+      <div class="compare-grid">
+        <!-- Manual Moodle -->
+        <div class="compare-card compare-bad">
+          <div class="compare-head">
+            <span class="compare-icon">😓</span>
+            <div>
+              <h3>الرفع اليدوي على المنصة</h3>
+              <span class="compare-time bad">10 – 15 دقيقة لكل امتحان</span>
+            </div>
+          </div>
+          <ul class="compare-list">
+            <li><span class="x-mark">✖</span> تنقّل متكرر بين 4 إلى 5 صفحات لكل امتحان واحد</li>
+            <li><span class="x-mark">✖</span> عناء تنسيق ملفات Word/PDF — أي مسافة غلط ترفض الملف بالكامل</li>
+            <li><span class="x-mark">✖</span> أخطاء سهلة الحدوث: نسيان إلغاء <code>Require view</code> أو تفعيل <code>Shuffle</code></li>
+            <li><span class="x-mark">✖</span> خطأ Moodle الشهير عند إدخال درجة نجاح أكبر من 10 قبل رفع الدرجة النهائية</li>
+            <li><span class="x-mark">✖</span> الرفع على مادة متشابهة في الاسم بالغلط (مثل «ثالثة أساسي» بدل «ثالثة عام»)</li>
+            <li><span class="x-mark">✖</span> تراكم الأسئلة المكررة في البنك وصعوبة حذفها أو تصدير جزء محدد منها</li>
+          </ul>
+        </div>
+
+        <!-- With MoodleMate -->
+        <div class="compare-card compare-good">
+          <div class="compare-badge">توفير ~85% من الوقت</div>
+          <div class="compare-head">
+            <span class="compare-icon">🚀</span>
+            <div>
+              <h3>باستخدام MoodleMate</h3>
+              <span class="compare-time good">1 – 2 دقيقة لكل امتحان</span>
+            </div>
+          </div>
+          <ul class="compare-list">
+            <li><span class="ok-mark">✔</span> شاشة عربية واحدة منظمة — يضبط كل الإعدادات والدرجات وشروط الإكمال تلقائياً</li>
+            <li><span class="ok-mark">✔</span> تحويل مجاني لملفات Word وPDF مع فحص وإصلاح تلقائي للتنسيق قبل الرفع</li>
+            <li><span class="ok-mark">✔</span> حماية كاملة من الخطأ: شريط باسم المادة المختارة + نافذة تأكيد نهائية قبل الرفع</li>
+            <li><span class="ok-mark">✔</span> ربط حسابي ذكي بين الدرجة النهائية ودرجة السؤال + إضافة أي عدد أسئلة على دفعات</li>
+            <li><span class="ok-mark">✔</span> تعديل القيم التي غيّرتها فقط على الامتحانات القديمة، أو استبدال الأسئلة بالكامل</li>
+            <li><span class="ok-mark">✔</span> كشف وحذف المكرر بضغطة زر + تصدير الأسئلة المحددة فقط بصيغة Aiken</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Compact Real-World Stat Strip -->
+      <div class="stats-strip">
+        <div class="stat-box">
+          <strong>~10 دقائق</strong>
+          <span>لرفع 5 امتحانات كاملة بدل أكثر من ساعة يدوياً</span>
+        </div>
+        <div class="stat-box">
+          <strong>أقل من دقيقة</strong>
+          <span>لتنظيف الأسئلة المكررة أو تعديل امتحان قديم</span>
+        </div>
+        <div class="stat-box">
+          <strong>0 أخطاء</strong>
+          <span>في شروط الإكمال ودرجات النجاح والترتيب العشوائي</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Grid -->
+  <section class="section" id="features">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">مميزات قوية بواجهة بسيطة</span>
+        <h2>كل ما تحتاجه لإدارة امتحاناتك في مكان واحد</h2>
+        <p>مصمم بعناية ليناسب أعضاء هيئة التدريس والموظفين بدون أي خبرة تقنية.</p>
+      </div>
+
+      <div class="features-grid">
+        <article class="feature-card">
+          <div class="feature-icon blue">🔐</div>
+          <h3>دخول آمن وبحث ذكي في المواد</h3>
+          <p>تسجيل الدخول يتم في متصفح Chrome مباشرة بدون تخزين كلمات مرور، مع جلب تلقائي لجميع موادك والبحث بأي ترتيب كلمات.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon indigo">🤖</div>
+          <h3>تحويل مجاني بالذكاء الاصطناعي</h3>
+          <p>حوّل ملفات Word (<code>.docx</code>) وPDF مباشرة لصيغة Aiken مع نافذة معاينة تفحص التنسيق وتصلح الأخطاء الشائعة تلقائياً.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon emerald">⚡</div>
+          <h3>إنشاء وضبط الامتحان بضغطة زر</h3>
+          <p>يضبط المواعيد، المدة (ساعات/دقائق)، درجة النجاح، الدرجة النهائية، درجة السؤال، الترتيب العشوائي، ودفعات الأسئلة تلقائياً.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon teal">🏦</div>
+          <h3>إدارة متكاملة لبنك أسئلة المادة</h3>
+          <p>استعرض الأسئلة مع التصفية حسب نوع السؤال بالعدد، ومعاينة أو تعديل أو إضافة سؤال جديد مباشرة من داخل البرنامج.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon amber">✨</div>
+          <h3>كشف المكرر واختيار عشوائي بالمراجعة</h3>
+          <p>حدّد الأسئلة المكررة واحذفها دفعة واحدة، أو اسحب عدداً عشوائياً من البنك وراجعه قبل إضافته للامتحان بدون رفع ملف جديد.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon sky">📥</div>
+          <h3>تصدير الأسئلة المحددة فقط (Aiken)</h3>
+          <p>بخلاف Moodle الذي يصدّر التصنيف كله، يمكنك تحديد أسئلة معينة وتصديرها وحدها كملف Aiken جاهز للنسخ الاحتياطي أو النقل.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon purple">✏️</div>
+          <h3>تعديل ذكي واستبدال كامل للأسئلة</h3>
+          <p>افتح أي امتحان قديم في المادة، عدّل القيم التي غيّرتها فقط، أو استبدل أسئلته بالكامل بملف جديد أو احذفه مع أسئلته بضغطة زر.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon rose">🛡️</div>
+          <h3>حماية ذكية ضد الأخطاء البشرية</h3>
+          <p>عدم اختيار أول مادة تلقائياً، نافذة تأكيد واضحة قبل الرفع، ربط حسابي في الاتجاهين للدرجات، وتصوير تلقائي للخطأ إن حدث.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Screenshots Showcase -->
+  <section class="section section-light" id="screenshots">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">شاهد البرنامج من الداخل</span>
+        <h2>واجهة عربية حديثة ومريحة للعين</h2>
+        <p>تنقّل بين الشاشات التالية واضغط على أي صورة لتكبيرها بالحجم الكامل.</p>
+      </div>
+
+      <div class="gallery-tabs" role="tablist">
+        <button type="button" class="gallery-tab active" data-index="0">1. الشاشة الرئيسية والمواد</button>
+        <button type="button" class="gallery-tab" data-index="1">2. بيانات الامتحان والرفع</button>
+        <button type="button" class="gallery-tab" data-index="2">3. إدارة بنك الأسئلة</button>
+        <button type="button" class="gallery-tab" data-index="3">4. معاينة وفحص Aiken</button>
+        <button type="button" class="gallery-tab" data-index="4">5. دليل الاستخدام المدمج</button>
+      </div>
+
+      <div class="gallery-stage">
+        <div class="window-mockup gallery-mockup">
+          <div class="window-chrome">
+            <span class="win-dot red"></span>
+            <span class="win-dot yellow"></span>
+            <span class="win-dot green"></span>
+            <span class="win-title" id="gallery-title">الشاشة الرئيسية — تسجيل الدخول والبحث في المواد</span>
+          </div>
+          <img
+            id="gallery-img"
+            src="assets/screenshots/01_main_dashboard.png"
+            alt="لقطة شاشة من برنامج MoodleMate"
+            class="gallery-img zoomable"
+          />
+        </div>
+        <p class="gallery-caption" id="gallery-caption">
+          اختيار المادة بوضوح مع أزرار الوصول السريع إلى «امتحانات هذه المادة» و«بنك أسئلة هذه المادة».
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works (3 Steps) -->
+  <section class="section" id="how-it-works">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">بداية سريعة</span>
+        <h2>ابدأ في 3 خطوات بسيطة فقط</h2>
+        <p>لا حاجة لأي إعدادات معقدة أو برمجة — يعمل مباشرة بعد التثبيت.</p>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-num">1</div>
+          <h3>حمّل وثبّت البرنامج</h3>
+          <p>نزّل ملف التثبيت <code>MoodleMate_Setup.exe</code> وثبّته بضغطتين بدون الحاجة لصلاحيات Admin أو Python.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">2</div>
+          <h3>سجّل دخولك واختر المادة</h3>
+          <p>اضغط «فتح المنصة وتسجيل الدخول» بحسابك في Chrome، وستظهر كل موادك تلقائياً للبحث والاختيار الفوري.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">3</div>
+          <h3>أدخل البيانات واضغط رفع</h3>
+          <p>اختر أو حوّل ملف الأسئلة (أو اسحب من بنك الأسئلة)، راجع نافذة التأكيد، ودع MoodleMate ينجز الباقي في ثوانٍ.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Coming Soon Roadmap -->
+  <section class="section section-dark" id="roadmap">
+    <div class="container">
+      <div class="section-header light">
+        <span class="section-kicker">يتطور باستمرار</span>
+        <h2>قريباً في التحديثات القادمة من MoodleMate</h2>
+        <p>لأن هدفنا أن يكون MoodleMate مساعدك الشامل لإدارة المنصة وليس للامتحانات فقط:</p>
+      </div>
+
+      <div class="roadmap-grid">
+        <div class="roadmap-item">
+          <span class="roadmap-badge">قريباً</span>
+          <h3>📎 رفع التكليفات (Assignments)</h3>
+          <p>إنشاء وضبط مواعيد تسليم ودرجات التكليفات والواجبات على عدة مواد بسرعة فائقة.</p>
+        </div>
+        <div class="roadmap-item">
+          <span class="roadmap-badge">قريباً</span>
+          <h3>📚 رفع الكتب والمحاضرات (PDF / Files)</h3>
+          <p>رفع وتنظيم ملفات المحاضرات والكتب الدراسية داخل أقسام المادة بضغطة زر.</p>
+        </div>
+        <div class="roadmap-item">
+          <span class="roadmap-badge">قريباً</span>
+          <h3>🧩 إضافة متصفح لكل الأنظمة</h3>
+          <p>نسخة خفيفة لمتصفح Chrome وEdge لتشغيل الأداة على Windows 7/8 وMac وLinux.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="section section-light" id="faq">
+    <div class="container faq-container">
+      <div class="section-header">
+        <span class="section-kicker">أسئلة شائعة</span>
+        <h2>إجابات سريعة على أكثر الأسئلة تكراراً</h2>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item open">
+          <button type="button" class="faq-q">
+            <span>هل البرنامج آمن على كلمة مرور حسابي في Moodle؟</span>
+            <span class="faq-arrow">▾</span>
+          </button>
+          <div class="faq-a">
+            <p>نعم 100%. تسجيل الدخول يتم داخل نافذة متصفح Google Chrome (أو Edge) الرسمية مباشرةً، والبرنامج لا يطلب ولا يقرأ ولا يخزّن كلمة مرورك إطلاقاً. كما يتوفر وضع آمن للأجهزة المشتركة مع زر «تسجيل خروج».</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-q">
+            <span>ما هي نسخ الويندوز والمتطلبات اللازمة للتشغيل؟</span>
+            <span class="faq-arrow">▾</span>
+          </button>
+          <div class="faq-a">
+            <p>يعمل البرنامج على <strong>Windows 10 و Windows 11 (نواة 64-bit)</strong>، ويتطلب فقط وجود متصفح Google Chrome أو Microsoft Edge (المثبّت افتراضياً في ويندوز). لا يحتاج إلى تثبيت Python ولا صلاحيات Administrator.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-q">
+            <span>هل يعمل إذا كانت واجهة Moodle عندي بالعربية أو بالإنجليزية؟</span>
+            <span class="faq-arrow">▾</span>
+          </button>
+          <div class="faq-a">
+            <p>نعم! تم تصميم كل خطوات الرفع والتعديل وبنك الأسئلة لتعمل بكفاءة تامة سواء كانت لغة حسابك على Moodle هي العربية أو الإنجليزية.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-q">
+            <span>كيف أحصل على التحديثات الجديدة للبرنامج مستقبلاً؟</span>
+            <span class="faq-arrow">▾</span>
+          </button>
+          <div class="faq-a">
+            <p>يفحص MoodleMate تلقائياً في الخلفية وجود أي إصدار أحدث، وعند توفر تحديث تظهر لك نافذة توضّح «ما الجديد» مع زر تحميل مباشر. وتثبيت التحديث الجديد يحافظ على جميع إعداداتك كما هي.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-q">
+            <span>هل ميزة تحويل ملفات Word وPDF بالذكاء الاصطناعي مجانية؟</span>
+            <span class="faq-arrow">▾</span>
+          </button>
+          <div class="faq-a">
+            <p>نعم، تعمل مباشرة عبر موقع Gemini المجاني داخل المتصفح دون الحاجة لشراء أي مفاتيح API، كما تتيح لك مراجعة الأسئلة وتصحيح التنسيق تلقائياً قبل الرفع.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA & Contact -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="cta-banner">
+        <div class="cta-text">
+          <h2>جاهز توفّر وقتك في الامتحانات القادمة؟</h2>
+          <p>حمّل MoodleMate الآن، وإذا واجهتك أي مشكلة أو لديك اقتراح لميزة جديدة يسعدنا تواصلك مباشرة.</p>
+          <div class="cta-buttons">
+            <a href="https://github.com/youssef1232004/MoodleMate/releases/latest" class="btn btn-success btn-lg download-link">
+              ⬇ تحميل MoodleMate الآن
+            </a>
+            <a href="mailto:youssefatef865@gmail.com?subject=MoodleMate%20Support" class="btn btn-outline-light btn-lg">
+              ✉️ تواصل عبر الإيميل
+            </a>
+            <button type="button" class="btn btn-outline-light btn-lg share-trigger">
+              📤 مشاركة الموقع
+            </button>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <h3>الدعم الفني والتواصل</h3>
+          <div class="contact-row">
+            <span class="c-icon">👨‍💻</span>
+            <div>
+              <small>المطوّر</small>
+              <strong>youssef04</strong>
+            </div>
+          </div>
+          <div class="contact-row">
+            <span class="c-icon">📧</span>
+            <div>
+              <small>البريد الإلكتروني</small>
+              <a href="mailto:youssefatef865@gmail.com">youssefatef865@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-row">
+            <span class="c-icon">🐙</span>
+            <div>
+              <small>GitHub</small>
+              <a href="https://github.com/youssef1232004" target="_blank" rel="noopener noreferrer">github.com/youssef1232004</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo.png" alt="MoodleMate" class="footer-logo" />
+        <span><strong>MoodleMate</strong> — طُوّر بواسطة <strong>youssef04</strong></span>
+      </div>
+      <div class="footer-links">
+        <span>Windows 10 / 11 (64-bit)</span>
+        <span>•</span>
+        <a href="mailto:youssefatef865@gmail.com">youssefatef865@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Zoom Modal -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="إغلاق">✕</button>
+    <img src="" alt="معاينة مكبّرة" id="lightbox-img" />
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
