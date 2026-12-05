@@ -1,5 +1,5 @@
 (function () {
-  const GITHUB_API = "https://api.github.com/repos/youssef1232004/MoodleMate/releases/latest";
+  const RELEASE_API = "https://api.github.com/repos/youssef1232004/MoodleMate/releases/latest";
 
   // 1. Mobile Navigation Toggle
   const menuToggle = document.getElementById("menu-toggle");
@@ -17,28 +17,28 @@
   const slides = [
     {
       src: "assets/screenshots/01_main_dashboard.png",
-      title: "الشاشة الرئيسية — تسجيل الدخول والبحث في المواد",
-      caption: "اختيار المادة بوضوح مع أزرار الوصول السريع إلى «امتحانات هذه المادة» و«بنك أسئلة هذه المادة».",
+      title: "الشاشة الرئيسية — تسجيل الدخول والبحث في المقررات",
+      caption: "تسجيل دخول ناجح، بحث سريع في المقررات بالاسم الكامل، وأزرار وصول فوري إلى «امتحانات هذه المادة» و«بنك أسئلة هذه المادة».",
     },
     {
       src: "assets/screenshots/02_exam_form.png",
-      title: "إعدادات الامتحان — المواعيد والدرجات والترتيب العشوائي",
-      caption: "ربط حسابي ذكي في الاتجاهين بين الدرجة النهائية ودرجة السؤال، وشريط متابعة بصري من 3 مراحل.",
+      title: "إعداد ورفع الامتحان — المواعيد والدرجات والترتيب العشوائي",
+      caption: "ضبط المواعيد والمدة والدرجات والترتيب العشوائي من شاشة واحدة، مع شريط متابعة واضح لخطوات الرفع.",
     },
     {
       src: "assets/screenshots/03_question_bank.png",
-      title: "إدارة بنك أسئلة المادة — فلتر بالنوع وكشف المكرر والتصدير",
-      caption: "تصفية لحظية حسب نوع السؤال، كشف وحذف المكرر، اختيار عشوائي بالمراجعة، وتصدير المحدد فقط كملف Aiken.",
+      title: "إدارة بنك الأسئلة — التصفية، المكرر، المعاينة والتصدير",
+      caption: "تصفية الأسئلة حسب النوع (اختيار من متعدد أو صح وخطأ)، كشف وحذف المكرر بضغطة زر، وسحب عشوائي أو تصدير مرن.",
     },
     {
       src: "assets/screenshots/04_aiken_preview.png",
-      title: "معاينة وفحص ملف Aiken — إصلاح تلقائي قبل الرفع",
-      caption: "يتأكد البرنامج من سلامة تنسيق الأسئلة وعددها قبل لمس المنصة، مع زر إصلاح تلقائي للتنسيق.",
+      title: "فحص وتصحيح الأسئلة بالذكاء الاصطناعي — مراجعة قبل الرفع",
+      caption: "فحص فوري لملف الأسئلة بعد التحويل من Word أو PDF مع تصحيح تلقائي للتنسيق ورسالة تأكيد واضحة قبل الرفع.",
     },
     {
       src: "assets/screenshots/05_user_guide.png",
-      title: "دليل الاستخدام السريع المدمج داخل البرنامج",
-      caption: "شرح تفاعلي من 5 شرائح يسهل على أي مستخدم غير تقني البدء في أقل من دقيقة.",
+      title: "دليل الاستخدام المدمج — بداية سريعة ومباشرة",
+      caption: "شرح تفاعلي منظم داخل البرنامج يوضح جميع الخطوات والمميزات بوضوح للبدء الفوري في أقل من دقيقة.",
     },
   ];
 
@@ -114,8 +114,8 @@
     btn.addEventListener("click", async () => {
       const shareUrl = window.location.href;
       const shareData = {
-        title: "MoodleMate — مساعدك الذكي لإدارة منصة Moodle",
-        text: "جرّب MoodleMate لرفع امتحانات Moodle وإدارة بنك الأسئلة بضغطة زر:",
+        title: "MoodleMate — ارفع امتحاناتك على Moodle في دقائق",
+        text: "جرّب MoodleMate لرفع امتحانات منصة جامعة أسوان وإدارة بنك الأسئلة بضغطة زر — امتحانين مجاناً:",
         url: shareUrl,
       };
       if (navigator.share) {
@@ -135,16 +135,14 @@
     });
   });
 
-  // 6. Auto-sync Latest Release Version & Direct EXE Link from GitHub Releases
-  fetch(GITHUB_API, { headers: { Accept: "application/vnd.github+json" } })
+  // 6. Auto-sync Latest Release Version & Direct Installer Link silently
+  fetch(RELEASE_API, { headers: { Accept: "application/vnd.github+json" } })
     .then((res) => (res.ok ? res.json() : null))
     .then((data) => {
       if (!data || !data.tag_name) return;
       const ver = data.tag_name.startsWith("v") ? data.tag_name : "v" + data.tag_name;
       const navVer = document.getElementById("nav-version");
-      const heroVer = document.getElementById("hero-version");
       if (navVer) navVer.textContent = ver;
-      if (heroVer) heroVer.textContent = ver;
 
       const exeAsset = (data.assets || []).find(
         (a) => a.name && a.name.toLowerCase().endsWith(".exe") && a.browser_download_url
@@ -153,12 +151,14 @@
         document.querySelectorAll(".download-link").forEach((link) => {
           link.setAttribute("href", exeAsset.browser_download_url);
         });
-        const sizeMB = (exeAsset.size / (1024 * 1024)).toFixed(1);
+        const sizeMB = Math.round(exeAsset.size / (1024 * 1024));
         const meta = document.getElementById("hero-file-meta");
-        if (meta) meta.textContent = `Windows 10 / 11 (64-bit) • ${sizeMB} MB`;
+        if (meta && sizeMB > 0) {
+          meta.textContent = `يعمل على Windows 10 و 11 • حجم خفيف ${sizeMB} MB • بدون بيانات دفع`;
+        }
       }
     })
     .catch(() => {
-      // Silently keep default release page URL before first release is published
+      // Keep default installer link silently
     });
 })();
