@@ -6,76 +6,110 @@
   const navLinks = document.getElementById("nav-links");
   if (menuToggle && navLinks) {
     menuToggle.addEventListener("click", () => {
-      navLinks.classList.toggle("open");
+      const isOpen = navLinks.classList.toggle("open");
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
     });
     navLinks.querySelectorAll("a").forEach((a) => {
-      a.addEventListener("click", () => navLinks.classList.remove("open"));
+      a.addEventListener("click", () => {
+        navLinks.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+      });
     });
   }
 
-  // 2. Interactive Screenshot Gallery
+  // 2. Hero Interactive App Showcase Slider (5 real app screenshots)
   const slides = [
     {
       src: "assets/screenshots/01_main_dashboard.png",
-      title: "الشاشة الرئيسية — تسجيل الدخول والبحث في المقررات",
-      caption: "تسجيل دخول ناجح، بحث سريع في المقررات بالاسم الكامل، وأزرار وصول فوري إلى «امتحانات هذه المادة» و«بنك أسئلة هذه المادة».",
+      title: "الشاشة الرئيسية والبحث في المقررات",
     },
     {
       src: "assets/screenshots/02_exam_form.png",
-      title: "إعداد ورفع الامتحان — المواعيد والدرجات والترتيب العشوائي",
-      caption: "ضبط المواعيد والمدة والدرجات والترتيب العشوائي من شاشة واحدة، مع شريط متابعة واضح لخطوات الرفع.",
+      title: "إعداد ورفع الامتحان",
     },
     {
       src: "assets/screenshots/03_question_bank.png",
-      title: "إدارة بنك الأسئلة — التصفية، المكرر، المعاينة والتصدير",
-      caption: "تصفية الأسئلة حسب النوع (اختيار من متعدد أو صح وخطأ)، كشف وحذف المكرر بضغطة زر، وسحب عشوائي أو تصدير مرن.",
+      title: "إدارة بنك الأسئلة",
     },
     {
       src: "assets/screenshots/04_aiken_preview.png",
-      title: "فحص وتصحيح الأسئلة بالذكاء الاصطناعي — مراجعة قبل الرفع",
-      caption: "فحص فوري لملف الأسئلة بعد التحويل من Word أو PDF مع تصحيح تلقائي للتنسيق ورسالة تأكيد واضحة قبل الرفع.",
+      title: "فحص وتصحيح الأسئلة بالذكاء الاصطناعي",
     },
     {
       src: "assets/screenshots/05_user_guide.png",
-      title: "دليل الاستخدام المدمج — بداية سريعة ومباشرة",
-      caption: "شرح تفاعلي منظم داخل البرنامج يوضح جميع الخطوات والمميزات بوضوح للبدء الفوري في أقل من دقيقة.",
+      title: "دليل الاستخدام المدمج",
     },
   ];
 
-  const galleryImg = document.getElementById("gallery-img");
-  const galleryTitle = document.getElementById("gallery-title");
-  const galleryCaption = document.getElementById("gallery-caption");
-  const galleryTabs = document.querySelectorAll(".gallery-tab");
+  const heroSlideImg = document.getElementById("hero-slide-img");
+  const heroSlideTitle = document.getElementById("hero-slide-title");
+  const heroSlideCounter = document.getElementById("hero-slide-counter");
+  const heroPrevBtn = document.getElementById("hero-prev-btn");
+  const heroNextBtn = document.getElementById("hero-next-btn");
+  const heroZoomBtn = document.getElementById("hero-zoom-btn");
+  const sliderDots = document.querySelectorAll(".slider-dot");
+  let activeSlideIdx = 0;
 
-  galleryTabs.forEach((tab) => {
-    tab.addEventListener("click", () => {
-      const idx = Number(tab.dataset.index || 0);
-      const slide = slides[idx];
-      if (!slide) return;
-      galleryTabs.forEach((t) => t.classList.remove("active"));
-      tab.classList.add("active");
-      galleryImg.src = slide.src;
-      galleryTitle.textContent = slide.title;
-      galleryCaption.textContent = slide.caption;
+  function renderSlide(idx) {
+    const total = slides.length;
+    activeSlideIdx = ((idx % total) + total) % total;
+    const slide = slides[activeSlideIdx];
+    if (heroSlideImg) {
+      heroSlideImg.src = slide.src;
+      heroSlideImg.alt = slide.title;
+      heroSlideImg.setAttribute("data-title", slide.title);
+    }
+    if (heroSlideTitle) heroSlideTitle.textContent = slide.title;
+    if (heroSlideCounter) heroSlideCounter.textContent = `${activeSlideIdx + 1} / ${total}`;
+    sliderDots.forEach((dot, i) => {
+      const isAct = i === activeSlideIdx;
+      dot.classList.toggle("active", isAct);
+      dot.setAttribute("aria-selected", String(isAct));
     });
-  });
+  }
 
-  // 3. Lightbox Zoom
+  sliderDots.forEach((dot) => {
+    dot.addEventListener("click", () => renderSlide(Number(dot.dataset.index || 0)));
+  });
+  if (heroPrevBtn) heroPrevBtn.addEventListener("click", () => renderSlide(activeSlideIdx - 1));
+  if (heroNextBtn) heroNextBtn.addEventListener("click", () => renderSlide(activeSlideIdx + 1));
+
+  // 3. Stitch-Style Lightbox Zoom Modal
   const lightbox = document.getElementById("lightbox");
   const lightboxImg = document.getElementById("lightbox-img");
+  const lightboxTitle = document.getElementById("lightbox-title");
   const lightboxClose = document.getElementById("lightbox-close");
 
-  document.querySelectorAll(".zoomable").forEach((img) => {
-    img.addEventListener("click", () => {
-      lightboxImg.src = img.getAttribute("src");
-      lightbox.classList.add("open");
-      lightbox.setAttribute("aria-hidden", "false");
-    });
-  });
+  function openLightbox(src, title) {
+    if (!lightbox || !lightboxImg) return;
+    lightboxImg.src = src;
+    if (lightboxTitle) {
+      lightboxTitle.textContent = title || "معاينة شاشة البرنامج";
+    }
+    lightbox.classList.add("open");
+    lightbox.setAttribute("aria-hidden", "false");
+    document.body.style.overflow = "hidden";
+  }
 
   function closeLightbox() {
+    if (!lightbox) return;
     lightbox.classList.remove("open");
     lightbox.setAttribute("aria-hidden", "true");
+    document.body.style.overflow = "";
+  }
+
+  if (heroSlideImg) {
+    heroSlideImg.addEventListener("click", () => {
+      const slide = slides[activeSlideIdx] || slides[0];
+      openLightbox(slide.src, slide.title);
+    });
+  }
+
+  if (heroZoomBtn) {
+    heroZoomBtn.addEventListener("click", () => {
+      const slide = slides[activeSlideIdx] || slides[0];
+      openLightbox(slide.src, slide.title);
+    });
   }
 
   if (lightboxClose) lightboxClose.addEventListener("click", closeLightbox);
@@ -93,8 +127,15 @@
     btn.addEventListener("click", () => {
       const item = btn.closest(".faq-item");
       const wasOpen = item.classList.contains("open");
-      document.querySelectorAll(".faq-item").forEach((el) => el.classList.remove("open"));
-      if (!wasOpen) item.classList.add("open");
+      document.querySelectorAll(".faq-item").forEach((el) => {
+        el.classList.remove("open");
+        const qBtn = el.querySelector(".faq-q");
+        if (qBtn) qBtn.setAttribute("aria-expanded", "false");
+      });
+      if (!wasOpen) {
+        item.classList.add("open");
+        btn.setAttribute("aria-expanded", "true");
+      }
     });
   });
 
@@ -128,7 +169,7 @@
       }
       try {
         await navigator.clipboard.writeText(shareUrl);
-        showToast("✅ تم نسخ رابط الموقع — يمكنك مشاركته الآن!");
+        showToast("تم نسخ رابط الموقع — يمكنك مشاركته الآن!");
       } catch (_) {
         showToast("انسخ الرابط من شريط العنوان لمشاركته.");
       }

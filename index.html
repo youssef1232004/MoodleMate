@@ -1,4 +1,4 @@
-ٍ<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8" />
@@ -9,585 +9,761 @@
   <meta property="og:description" content="وفّر أكثر من 85% من وقتك: حوّل ملفات Word وPDF بالذكاء الاصطناعي، واضبط الامتحانات وبنك الأسئلة بضغطة زر — وجرّب امتحانين مجاناً." />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="assets/screenshots/01_main_dashboard.png" />
-  <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="shortcut icon" href="assets/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="48x48" href="assets/favicon-48x48.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192x192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- Navbar -->
-  <header class="navbar" id="navbar">
-    <div class="container nav-inner">
-      <a href="#top" class="brand">
-        <img src="assets/logo.png" alt="MoodleMate" class="brand-logo" />
-        <div class="brand-text">
-          <span class="brand-name">MoodleMate</span>
-          <span class="brand-badge" id="nav-version">v1.0.0</span>
-        </div>
-      </a>
-
-      <nav class="nav-links" id="nav-links">
-        <a href="#comparison">المقارنة</a>
-        <a href="#features">المميزات</a>
-        <a href="#screenshots">صور البرنامج</a>
-        <a href="#how-it-works">كيف يعمل</a>
-        <a href="#pricing">الأسعار</a>
-        <a href="#faq">الأسئلة الشائعة</a>
-        <a href="#contact">التواصل</a>
-      </nav>
-
-      <div class="nav-actions">
-        <button type="button" class="btn btn-ghost btn-sm share-trigger" aria-label="مشاركة الرابط">
-          <span>📤</span> مشاركة
-        </button>
-        <a href="https://github.com/youssef1232004/MoodleMate/releases/latest" class="btn btn-primary btn-sm download-link">
-          جرّب مجاناً الآن
+  <div class="page-shell">
+    <!-- 1. Sticky RTL Navbar (#22293B) -->
+    <header class="navbar" id="navbar">
+      <div class="container nav-inner">
+        <a href="#top" class="brand">
+          <img src="assets/logo.png" alt="MoodleMate" class="brand-logo" />
+          <div class="brand-text">
+            <span class="brand-name">MoodleMate</span>
+            <span class="brand-badge" id="nav-version">v1.0.0</span>
+          </div>
         </a>
-        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="القائمة">☰</button>
-      </div>
-    </div>
-  </header>
 
-  <!-- Hero Section -->
-  <section class="hero" id="top">
-    <div class="hero-glow"></div>
-    <div class="container hero-grid">
-      <div class="hero-content">
-        <h1>
-          ارفع امتحاناتك على
-          <span class="text-gradient">Moodle</span>
-          في دقائق — ووفّر أكثر من 85% من وقتك
-        </h1>
-        <p class="hero-desc">
-          ودّع إهدار الوقت في تنسيق الملفات والتنقّل الممل بين صفحات المنصة. مع <strong>MoodleMate</strong>، حوّل امتحاناتك من Word أو PDF بالذكاء الاصطناعي، واضبط المواعيد والدرجات وبنك الأسئلة بالكامل بضغطة زر — محلياً من جهازك وبأمان تام دون حفظ كلمة مرورك أو أسئلتك.
-        </p>
+        <nav class="nav-links" id="nav-links" aria-label="التنقل الرئيسي">
+          <a href="#comparison">المقارنة</a>
+          <a href="#features">المميزات</a>
+          <a href="#how-it-works">كيف يعمل</a>
+          <a href="#pricing">الأسعار</a>
+          <a href="#faq">الأسئلة الشائعة</a>
+          <a href="#contact">التواصل</a>
+        </nav>
 
-        <div class="hero-cta">
-          <a href="https://github.com/youssef1232004/MoodleMate/releases/latest" class="btn btn-success btn-lg download-link" id="hero-download-btn">
-            <span class="btn-icon">⬇</span>
-            <span>حمّل البرنامج وجرّب امتحانين مجاناً</span>
+        <div class="nav-actions">
+          <button type="button" class="btn btn-nav-ghost btn-sm share-trigger" aria-label="مشاركة الرابط">
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle>
+              <path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"></path>
+            </svg>
+            <span>مشاركة</span>
+          </button>
+          <a href="https://github.com/youssef1232004/MoodleMate/releases/latest" class="btn btn-primary btn-sm download-link">
+            جرّب مجاناً الآن
           </a>
-          <button type="button" class="btn btn-outline-light btn-lg share-trigger">
-            📤 شارك مع زملائك
+          <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="القائمة">
+            <svg class="ico-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+              <path d="M4 7h16M4 12h16M4 17h16"></path>
+            </svg>
           </button>
         </div>
-        <p class="hero-submeta" id="hero-file-meta">يعمل على Windows 10 و 11 • حجم خفيف 45 MB</p>
-
-        <div class="trust-bar">
-          <div class="trust-item">🔒 أمان 100% — لا نحفظ كلمة مرورك ولا أسئلتك</div>
-          <div class="trust-item">⚡ سرعة فائقة — توفير أكثر من 85% من وقتك</div>
-          <div class="trust-item">🤖 تحويل وإصلاح الأسئلة بالذكاء الاصطناعي</div>
-          <div class="trust-item">🎓 مخصص لمنصة جامعة أسوان (عربي وإنجليزي)</div>
-        </div>
       </div>
+    </header>
 
-      <div class="hero-visual">
-        <div class="window-mockup">
-          <div class="window-chrome">
-            <span class="win-dot red"></span>
-            <span class="win-dot yellow"></span>
-            <span class="win-dot green"></span>
-            <span class="win-title">MoodleMate — مساعدك الذكي لإدارة المنصة</span>
-          </div>
-          <img
-            src="assets/screenshots/01_main_dashboard.png"
-            alt="الواجهة الرئيسية لبرنامج MoodleMate"
-            class="hero-img zoomable"
-            loading="eager"
-          />
-        </div>
-      </div>
-    </div>
-  </section>
+    <main class="main-content">
+      <!-- 2. Split Hero Section (#22293B) -->
+      <section class="hero" id="top">
+        <div class="container">
+          <div class="hero-split">
+            <!-- Right Column: Headline, Description & CTAs -->
+            <div class="hero-content">
+              <h1>
+                ارفع امتحاناتك على Moodle في دقائق — ووفّر أكثر من 85% من وقتك
+              </h1>
+              <p class="hero-desc">
+                ودّع إهدار الوقت في تنسيق الملفات والتنقّل الممل بين صفحات المنصة. مع <strong>MoodleMate</strong>، حوّل امتحاناتك من Word أو PDF بالذكاء الاصطناعي، واضبط المواعيد والدرجات وبنك الأسئلة بالكامل بضغطة زر — محلياً من جهازك وبأمان تام دون حفظ كلمة مرورك أو أسئلتك.
+              </p>
 
-  <!-- Comparison Section -->
-  <section class="section section-light" id="comparison">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-kicker">لماذا MoodleMate؟</span>
-        <h2>فرق حقيقي في الوقت والمجهود — من أول امتحان</h2>
-        <p>قارن بنفسك بين ما يستغرقه رفع امتحان واحد بالطريقة التقليدية، وبين إنجازه عبر MoodleMate في وقت الميدتيرم.</p>
-      </div>
+              <div class="hero-cta-row">
+                <a href="https://github.com/youssef1232004/MoodleMate/releases/latest" class="btn btn-emerald btn-lg download-link" id="hero-download-btn">
+                  <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"></path>
+                  </svg>
+                  <span>حمّل البرنامج وجرّب امتحانين مجاناً</span>
+                </a>
 
-      <div class="compare-grid">
-        <!-- Manual Moodle -->
-        <div class="compare-card compare-bad">
-          <div class="compare-head">
-            <span class="compare-icon">😓</span>
-            <div>
-              <h3>الرفع اليدوي على المنصة</h3>
-              <span class="compare-time bad">10 – 15 دقيقة لكل امتحان</span>
+                <button type="button" class="btn btn-nav-ghost btn-lg share-trigger">
+                  <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle>
+                    <path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"></path>
+                  </svg>
+                  <span>شارك مع زملائك</span>
+                </button>
+              </div>
+              <p class="hero-submeta" id="hero-file-meta">يعمل على Windows 10 و 11 • حجم خفيف 45 MB</p>
+            </div>
+
+            <!-- Left Column: Interactive Framed App Showcase (5 Screens + Lightbox) -->
+            <div class="hero-visual">
+              <div class="hero-window">
+                <div class="hero-window-bar">
+                  <div class="hero-window-meta">
+                    <span class="hero-slide-counter" id="hero-slide-counter">1 / 5</span>
+                    <span class="hero-window-title" id="hero-slide-title">الشاشة الرئيسية والبحث في المقررات</span>
+                  </div>
+                  <button type="button" class="hero-zoom-btn" id="hero-zoom-btn" aria-label="تكبير الصورة">
+                    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path>
+                    </svg>
+                    <span>تكبير</span>
+                  </button>
+                </div>
+
+                <div class="hero-window-body">
+                  <img
+                    id="hero-slide-img"
+                    src="assets/screenshots/01_main_dashboard.png"
+                    alt="الواجهة الرئيسية لبرنامج MoodleMate"
+                    data-title="الشاشة الرئيسية والبحث في المقررات"
+                    class="hero-img zoomable"
+                    loading="eager"
+                  />
+                </div>
+
+                <div class="hero-window-footer">
+                  <button type="button" class="slider-arrow" id="hero-prev-btn" aria-label="الشاشة السابقة">
+                    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="m9 18 6-6-6-6"></path>
+                    </svg>
+                  </button>
+
+                  <div class="slider-dots" role="tablist" aria-label="شاشات البرنامج">
+                    <button type="button" role="tab" aria-selected="true" class="slider-dot active" data-index="0" title="1. الشاشة الرئيسية والبحث في المقررات" aria-label="1. الشاشة الرئيسية والبحث في المقررات"></button>
+                    <button type="button" role="tab" aria-selected="false" class="slider-dot" data-index="1" title="2. إعداد ورفع الامتحان" aria-label="2. إعداد ورفع الامتحان"></button>
+                    <button type="button" role="tab" aria-selected="false" class="slider-dot" data-index="2" title="3. إدارة بنك الأسئلة" aria-label="3. إدارة بنك الأسئلة"></button>
+                    <button type="button" role="tab" aria-selected="false" class="slider-dot" data-index="3" title="4. فحص وتصحيح الأسئلة بالذكاء الاصطناعي" aria-label="4. فحص وتصحيح الأسئلة بالذكاء الاصطناعي"></button>
+                    <button type="button" role="tab" aria-selected="false" class="slider-dot" data-index="4" title="5. دليل الاستخدام المدمج" aria-label="5. دليل الاستخدام المدمج"></button>
+                  </div>
+
+                  <button type="button" class="slider-arrow" id="hero-next-btn" aria-label="الشاشة التالية">
+                    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="m15 18-6-6 6-6"></path>
+                    </svg>
+                  </button>
+                </div>
+              </div>
             </div>
           </div>
-          <ul class="compare-list">
-            <li><span class="x-mark">✖</span> تنقّل مرهق بين 4 إلى 5 صفحات مختلفة لضبط امتحان واحد فقط.</li>
-            <li><span class="x-mark">✖</span> وقت طويل يضيع في تنسيق ملفات Word وPDF — وأي مسافة زائدة ترفض الملف بالكامل.</li>
-            <li><span class="x-mark">✖</span> أخطاء شائعة تتكرر مع الضغط مثل نسيان تفعيل إعداد في الامتحان.</li>
-            <li><span class="x-mark">✖</span> تعديل متعب وبطيء عند تغيير بيانات أو استبدال أسئلة امتحان سابق.</li>
-            <li><span class="x-mark">✖</span> تراكم الأسئلة المكررة في بنك الأسئلة وصعوبة فرزها أو حذفها.</li>
-          </ul>
-        </div>
 
-        <!-- With MoodleMate -->
-        <div class="compare-card compare-good">
-          <div class="compare-badge">توفير أكثر من 85% من الوقت</div>
-          <div class="compare-head">
-            <span class="compare-icon">🚀</span>
-            <div>
-              <h3>باستخدام MoodleMate</h3>
-              <span class="compare-time good">دقيقة إلى دقيقتين لكل امتحان</span>
+          <!-- 4 Trust Items Row -->
+          <div class="trust-bar">
+            <div class="trust-item">
+              <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="M9 12l2 2 4-4"></path>
+              </svg>
+              <span>أمان 100% — لا نحفظ كلمة مرورك ولا أسئلتك</span>
             </div>
-          </div>
-          <ul class="compare-list">
-            <li><span class="ok-mark">✔</span> شاشة عربية واحدة منظمة تضبط المواعيد والدرجات وشروط الإكمال تلقائياً.</li>
-            <li><span class="ok-mark">✔</span> تحويل ذكي لملفات Word وPDF إلى أسئلة جاهزة للرفع، مع فحص وإصلاح فوري لأي خطأ في التنسيق.</li>
-            <li><span class="ok-mark">✔</span> أمان ودقة كاملة: شاشة تأكيد واضحة باسم المادة وكل التفاصيل قبل الضغط على رفع.</li>
-            <li><span class="ok-mark">✔</span> تعديل الامتحانات السابقة أو استبدال الأسئلة بالكامل بسهولة وأمان.</li>
-            <li><span class="ok-mark">✔</span> كشف وحذف الأسئلة المكررة بضغطة زر، وإدارة كاملة لبنك الأسئلة من مكان واحد.</li>
-          </ul>
-        </div>
-      </div>
-
-      <!-- Compact Real-World Stat Strip -->
-      <div class="stats-strip">
-        <div class="stat-box">
-          <strong>~10 دقائق فقط</strong>
-          <span>لرفع 5 امتحانات كاملة بدلاً من أكثر من ساعة يدوياً.</span>
-        </div>
-        <div class="stat-box">
-          <strong>أقل من دقيقة</strong>
-          <span>لتنظيف بنك الأسئلة من المكرر أو تعديل امتحان سابق.</span>
-        </div>
-        <div class="stat-box">
-          <strong>0 أخطاء</strong>
-          <span>في المواعيد والدرجات والترتيب العشوائي وشروط الإكمال.</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Features Grid -->
-  <section class="section" id="features">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-kicker">لماذا يعتمد عليه أعضاء هيئة التدريس؟</span>
-        <h2>سرعة، أمان، وذكاء اصطناعي — في برنامج واحد سهل الاستخدام</h2>
-        <p>كل أدوات إدارة الامتحانات وبنك الأسئلة مصممة بوضوح وبساطة لتنجز عملك في دقائق دون أي تعقيد.</p>
-      </div>
-
-      <div class="features-grid">
-        <article class="feature-card">
-          <div class="feature-icon indigo" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/><path d="M5 3v4"/><path d="M19 17v4"/><path d="M3 5h4"/><path d="M17 19h4"/></svg>
-          </div>
-          <h3>تحويل وإصلاح الأسئلة بالذكاء الاصطناعي</h3>
-          <p>اختر ملف Word أو PDF، وسيحوّله البرنامج إلى صيغة جاهزة للرفع على المنصة، مع مراجعة فورية وتصحيح تلقائي لأي خطأ في الترقيم أو الإجابات قبل الرفع.</p>
-        </article>
-
-        <article class="feature-card">
-          <div class="feature-icon blue" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-          </div>
-          <h3>أمان كامل لحسابك وأسئلة امتحاناتك</h3>
-          <p>تسجيل الدخول يتم داخل متصفح Chrome أو Edge الرسمي دون طلب أو حفظ كلمة مرورك نهائياً. كما تتم عمليات الرفع وإدارة الأسئلة محلياً من جهازك مباشرة إلى منصة الجامعة، ولا نحتفظ بأي نسخة من أسئلة امتحاناتك على الإطلاق.</p>
-        </article>
-
-        <article class="feature-card">
-          <div class="feature-icon emerald" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-          </div>
-          <h3>إنشاء وضبط الامتحان بضغطة زر</h3>
-          <p>اضبط مواعيد الفتح والإغلاق والمدة والدرجة النهائية ودرجة النجاح والترتيب العشوائي وإعدادات الإكمال من شاشة واحدة، ويتولى البرنامج تنفيذ كل الخطوات على المنصة تلقائياً.</p>
-        </article>
-
-        <article class="feature-card">
-          <div class="feature-icon teal" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg>
-          </div>
-          <h3>إدارة شاملة لبنك الأسئلة</h3>
-          <p>استعرض كل أسئلة المادة، صنفّها حسب النوع (اختيار من متعدد أو صح وخطأ)، عاين الأسئلة داخل البرنامج، وأضف أو عدّل أي سؤال مباشرة بسهولة.</p>
-        </article>
-
-        <article class="feature-card">
-          <div class="feature-icon amber" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 18h1.4c1.3 0 2.5-.6 3.3-1.7l6.1-8.6c.7-1.1 2-1.7 3.3-1.7H22"/><path d="m18 2 4 4-4 4"/><path d="M2 6h1.9c1.5 0 2.9.9 3.6 2.2"/><path d="M22 18h-5.9c-1.3 0-2.6-.7-3.3-1.8l-.5-.8"/><path d="m18 14 4 4-4 4"/></svg>
-          </div>
-          <h3>تنظيف المكرر وسحب عشوائي ذكي</h3>
-          <p>يكتشف البرنامج الأسئلة المكررة بدقة عالية ويحذفها دفعة واحدة، كما يتيح لك سحب عدد عشوائي من بنك الأسئلة ومراجعته قبل إضافته للامتحان.</p>
-        </article>
-
-        <article class="feature-card">
-          <div class="feature-icon purple" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
-          </div>
-          <h3>تعديل سهل وحماية للامتحانات الجارية</h3>
-          <p>افتح أي امتحان سابق لتعديل بياناته أو استبدال أسئلته بسهولة، أو أضف أسئلة جديدة مع إعادة توزيع الدرجات تلقائياً. كما يحميك البرنامج تلقائياً من تعديل أي امتحان بدأ الطلاب في حله بالفعل.</p>
-        </article>
-
-        <article class="feature-card">
-          <div class="feature-icon sky" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
-          </div>
-          <h3>تصدير مرن للأسئلة</h3>
-          <p>بدلاً من تصدير بنك الأسئلة بالكامل، يمكنك تحديد أسئلة معينة فقط وتصديرها في ملف جاهز للاحتفاظ بنسخة احتياطية أو استخدامها لاحقاً.</p>
-        </article>
-
-        <article class="feature-card">
-          <div class="feature-icon rose" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="m9 12 2 2 4-4"/></svg>
-          </div>
-          <h3>حماية ضد الأخطاء البشرية</h3>
-          <p>بحث ذكي وسريع في جميع مقرراتك بالاسم الكامل دون اختصار، وشاشة تأكيد نهائية تعرض كل بيانات الامتحان قبل الرفع لضمان دقة كل خطوة.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- Interactive Screenshots Showcase -->
-  <section class="section section-light" id="screenshots">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-kicker">شاهد البرنامج من الداخل</span>
-        <h2>واجهة عربية واضحة ومريحة للعين</h2>
-        <p>تصفّح شاشات البرنامج واضغط على أي صورة لتكبيرها ومشاهدة التفاصيل.</p>
-      </div>
-
-      <div class="gallery-tabs" role="tablist">
-        <button type="button" class="gallery-tab active" data-index="0">1. الشاشة الرئيسية والبحث في المقررات</button>
-        <button type="button" class="gallery-tab" data-index="1">2. إعداد ورفع الامتحان</button>
-        <button type="button" class="gallery-tab" data-index="2">3. إدارة بنك الأسئلة</button>
-        <button type="button" class="gallery-tab" data-index="3">4. فحص وتصحيح الأسئلة بالذكاء الاصطناعي</button>
-        <button type="button" class="gallery-tab" data-index="4">5. دليل الاستخدام المدمج</button>
-      </div>
-
-      <div class="gallery-stage">
-        <div class="window-mockup gallery-mockup">
-          <div class="window-chrome">
-            <span class="win-dot red"></span>
-            <span class="win-dot yellow"></span>
-            <span class="win-dot green"></span>
-            <span class="win-title" id="gallery-title">الشاشة الرئيسية — تسجيل الدخول والبحث في المقررات</span>
-          </div>
-          <img
-            id="gallery-img"
-            src="assets/screenshots/01_main_dashboard.png"
-            alt="لقطة شاشة من برنامج MoodleMate"
-            class="gallery-img zoomable"
-          />
-        </div>
-        <p class="gallery-caption" id="gallery-caption">
-          تسجيل دخول ناجح، بحث سريع في المقررات بالاسم الكامل، وأزرار وصول فوري إلى «امتحانات هذه المادة» و«بنك أسئلة هذه المادة».
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <!-- How It Works (3 Steps) -->
-  <section class="section" id="how-it-works">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-kicker">بداية سريعة في 3 خطوات</span>
-        <h2>ابدأ في 3 خطوات — بدون أي خطوات معقدة</h2>
-      </div>
-
-      <div class="steps-grid">
-        <div class="step-card">
-          <div class="step-num">1</div>
-          <h3>حمّل وثبّت البرنامج</h3>
-          <p>نزّل ملف التثبيت وثبّته بضغطتين في ثوانٍ، ليكون جاهزاً للعمل فوراً على جهازك.</p>
-        </div>
-        <div class="step-card">
-          <div class="step-num">2</div>
-          <h3>سجّل دخولك واختر المادة</h3>
-          <p>اضغط «فتح المنصة وتسجيل الدخول» بحسابك المعتاد في المتصفح، وستظهر كل موادك تلقائياً للبحث والاختيار الفوري.</p>
-        </div>
-        <div class="step-card">
-          <div class="step-num">3</div>
-          <h3>أضف الأسئلة واضغط رفع</h3>
-          <p>حوّل ملفك بالذكاء الاصطناعي أو اختر من بنك الأسئلة، راجع شاشة التأكيد النهائية، واترك <strong>MoodleMate</strong> ينجز الباقي في ثوانٍ.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Pricing Section (Launch Offer) -->
-  <section class="section section-light" id="pricing">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-kicker">الباقات والأسعار — عرض الإطلاق</span>
-        <h2>جرّب بنفسك أولاً — واشترك بسعر الإطلاق</h2>
-      </div>
-
-      <!-- Free Trial Highlight Banner -->
-      <div class="trial-banner">
-        <span class="trial-icon">🎁</span>
-        <p>
-          <strong>تجربة مجانية كاملة:</strong> ارفع <strong>امتحانين كاملين مجاناً</strong> بكامل مميزات البرنامج (الذكاء الاصطناعي، بنك الأسئلة، والرفع التلقائي) قبل الاشتراك.
-        </p>
-      </div>
-
-      <!-- 3 Pricing Cards -->
-      <div class="pricing-grid">
-        <!-- Plan 1: Semester -->
-        <article class="pricing-card">
-          <div class="plan-top">
-            <span class="plan-badge">عرض الإطلاق للفصل الحالي</span>
-            <h3>الفصل الدراسي</h3>
-          </div>
-          <div class="plan-price">
-            <span class="price-old">250 ج</span>
-            <div class="price-current">
-              <strong>200</strong>
-              <span>جنيه</span>
+            <div class="trust-item">
+              <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path>
+              </svg>
+              <span>سرعة فائقة — توفير أكثر من 85% من وقتك</span>
             </div>
-            <span class="price-period">/ للفصل الدراسي (4 شهور)</span>
-          </div>
-          <ul class="plan-features">
-            <li><span class="ok-mark">✔</span> حساب Moodle واحد</li>
-            <li><span class="ok-mark">✔</span> يعمل على جهازين بحد أقصى</li>
-            <li><span class="ok-mark">✔</span> جميع مميزات الرفع والتعديل وبنك الأسئلة والذكاء الاصطناعي</li>
-            <li><span class="ok-mark">✔</span> تحديثات تلقائية مجانية طوال فترة الاشتراك</li>
-          </ul>
-          <a href="https://github.com/youssef1232004/MoodleMate/releases/latest" class="btn btn-primary btn-lg plan-cta download-link">
-            ابدأ التجربة المجانية
-          </a>
-        </article>
-
-        <!-- Plan 2: Annual (Featured) -->
-        <article class="pricing-card featured">
-          <div class="plan-top">
-            <span class="plan-badge featured-badge">الأكثر توفيراً — عرض الإطلاق</span>
-            <h3>الباقة السنوية</h3>
-          </div>
-          <div class="plan-price">
-            <span class="price-old">400 ج</span>
-            <div class="price-current">
-              <strong>300</strong>
-              <span>جنيه</span>
+            <div class="trust-item">
+              <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><path d="M14 2v6h6M9 15l2 2 4-4"></path>
+              </svg>
+              <span>تحويل وإصلاح الأسئلة بالذكاء الاصطناعي</span>
             </div>
-            <span class="price-period">/ للسنة الكاملة (12 شهر)</span>
-            <div class="plan-saving-pill">وفّر 100 جنيه + شاملة الفصل الصيفي</div>
-          </div>
-          <ul class="plan-features">
-            <li><span class="ok-mark">✔</span> حساب Moodle واحد</li>
-            <li><span class="ok-mark">✔</span> يعمل على جهازين بحد أقصى</li>
-            <li><span class="ok-mark">✔</span> جميع المميزات والتحديثات التلقائية طوال العام</li>
-          </ul>
-          <a href="https://github.com/youssef1232004/MoodleMate/releases/latest" class="btn btn-success btn-lg plan-cta download-link">
-            ابدأ التجربة المجانية
-          </a>
-        </article>
-
-        <!-- Plan 3: Department -->
-        <article class="pricing-card">
-          <div class="plan-top">
-            <span class="plan-badge dept-badge">للأقسام وأعضاء هيئة التدريس</span>
-            <h3>باقة القسم</h3>
-          </div>
-          <div class="plan-price">
-            <div class="price-current custom-price">
-              <strong>سعر مخصص</strong>
-            </div>
-            <span class="price-period">حسب عدد الحسابات</span>
-          </div>
-          <ul class="plan-features">
-            <li><span class="ok-mark">✔</span> مصممة لرفع امتحانات عدة دكاترة داخل القسم بسهولة</li>
-            <li><span class="ok-mark">✔</span> إمكانية ربط عدة حسابات Moodle بخصم خاص</li>
-            <li><span class="ok-mark">✔</span> أولوية في الدعم الفني والتفعيل</li>
-          </ul>
-          <a href="https://wa.me/201158259889?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A8%D8%A7%D9%82%D8%A9%20%D8%A7%D9%84%D9%82%D8%B3%D9%85%20%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20MoodleMate" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark btn-lg plan-cta whatsapp-link">
-            💬 تواصل معنا عبر واتساب
-          </a>
-        </article>
-      </div>
-
-      <!-- Payment, Activation & Guarantee Notes -->
-      <div class="pricing-notes">
-        <div class="pricing-note-card">
-          <span class="note-icon">💳</span>
-          <div>
-            <h4>دفع سهل وآمن من داخل البرنامج</h4>
-            <p>عبر <strong>InstaPay</strong> أو <strong>المحافظ الإلكترونية</strong> (فودافون كاش وغيرها) برفع صورة الإيصال مباشرة.</p>
-          </div>
-        </div>
-        <div class="pricing-note-card">
-          <span class="note-icon">⚡</span>
-          <div>
-            <h4>تفعيل سريع</h4>
-            <p>يتم التفعيل غالباً في <strong>نفس اليوم</strong> (وبحد أقصى خلال 3 أيام عمل) ويصلك إشعار فوري على بريدك الإلكتروني.</p>
-          </div>
-        </div>
-        <div class="pricing-note-card">
-          <span class="note-icon">🛡️</span>
-          <div>
-            <h4>ضمان راحة البال</h4>
-            <p>جرّب امتحانين مجاناً أولاً لتتأكد بنفسك، وبعد الاشتراك نضمن لك استرداد كامل المبلغ في حال وجود أي مشكلة من طرفنا تمنع تشغيل البرنامج ولم نتمكن من حلها.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Coming Soon Roadmap -->
-  <section class="section section-dark" id="roadmap">
-    <div class="container">
-      <div class="section-header light">
-        <span class="section-kicker">قريباً في التحديثات القادمة</span>
-        <h2>يتطور باستمرار لخدمة عملك الأكاديمي</h2>
-        <p>هدفنا أن يكون <strong>MoodleMate</strong> مساعدك اليومي الشامل على منصة جامعة أسوان:</p>
-      </div>
-
-      <div class="roadmap-grid">
-        <div class="roadmap-item">
-          <span class="roadmap-badge">قريباً</span>
-          <h3>📄 استيراد ملفات Word التي تحتوي على صور داخل الأسئلة</h3>
-          <p>قراءة ملف الامتحان بالكامل مع <strong>ربط كل صورة بسؤالها المحدد بدقة</strong>، وشاشة معاينة لمراجعة كل سؤال وصورته والتأكد من التطابق قبل الرفع دفعة واحدة — بشكل منظم ومضبوط تماماً.</p>
-        </div>
-        <div class="roadmap-item">
-          <span class="roadmap-badge">قريباً</span>
-          <h3>📎 رفع وإدارة التكليفات (Assignments)</h3>
-          <p>إنشاء وضبط مواعيد تسليم ودرجات التكليفات بسرعة فائقة.</p>
-        </div>
-        <div class="roadmap-item">
-          <span class="roadmap-badge">قريباً</span>
-          <h3>📚 رفع الكتب والمحاضرات</h3>
-          <p>تنظيم ورفع ملفات المقررات داخل أقسام المادة بضغطة زر.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FAQ Section -->
-  <section class="section section-light" id="faq">
-    <div class="container faq-container">
-      <div class="section-header">
-        <span class="section-kicker">الأسئلة الشائعة</span>
-        <h2>إجابات واضحة على أكثر الأسئلة تكراراً</h2>
-      </div>
-
-      <div class="faq-list">
-        <div class="faq-item open">
-          <button type="button" class="faq-q">
-            <span>هل حسابي وأسئلة امتحاناتي في أمان تام؟</span>
-            <span class="faq-arrow">▾</span>
-          </button>
-          <div class="faq-a">
-            <p>نعم 100%. تسجيل الدخول يتم داخل نافذة متصفح Chrome أو Edge الرسمية مباشرة، ولا يطلب البرنامج كلمة مرورك ولا يحفظها أبداً. كما أن جميع ملفاتك وعمليات الرفع تتم محلياً من جهازك مباشرة إلى منصة الجامعة، ولا نحتفظ بأي نسخة من أسئلة امتحاناتك على الإطلاق.</p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button type="button" class="faq-q">
-            <span>هل يعمل البرنامج على منصة جامعة أسوان؟</span>
-            <span class="faq-arrow">▾</span>
-          </button>
-          <div class="faq-a">
-            <p>نعم، <strong>MoodleMate</strong> مصمم ومُجرّب بالكامل خصيصاً لمنصة التعليم الإلكتروني بجامعة أسوان (<code>elc.aswu.edu.eg</code>)، ويعمل بكفاءة سواء كانت واجهة حسابك باللغة العربية أو الإنجليزية.</p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button type="button" class="faq-q">
-            <span>كيف تعمل ميزة تحويل الأسئلة بالذكاء الاصطناعي؟</span>
-            <span class="faq-arrow">▾</span>
-          </button>
-          <div class="faq-a">
-            <p>بمجرد اختيار ملف Word أو PDF أو لصق الأسئلة، يقوم البرنامج بتحويلها وتنسيقها تلقائياً بالذكاء الاصطناعي، مع فحص فوري يكتشف ويصلح أخطاء الترقيم أو الإجابات قبل الرفع لتجنب رفض المنصة للملف.</p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button type="button" class="faq-q">
-            <span>كيف أجرّب البرنامج، وكيف يتم الدفع والتفعيل؟</span>
-            <span class="faq-arrow">▾</span>
-          </button>
-          <div class="faq-a">
-            <p>يمكنك تحميل البرنامج ورفع <strong>امتحانين كاملين مجاناً</strong> بكامل المميزات. وعند رغبتك في الاشتراك، تختار الباقة من داخل البرنامج وتحوّل عبر <strong>InstaPay</strong> أو <strong>المحافظ الإلكترونية</strong> وترفع صورة الإيصال؛ ويتم التفعيل غالباً في نفس اليوم (وبحد أقصى 3 أيام عمل) مع إشعار فوري على بريدك الإلكتروني.</p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button type="button" class="faq-q">
-            <span>ما هي متطلبات تشغيل البرنامج؟</span>
-            <span class="faq-arrow">▾</span>
-          </button>
-          <div class="faq-a">
-            <p>يعمل البرنامج على أجهزة الكمبيوتر بنظام <strong>Windows 10 أو Windows 11</strong> مع وجود متصفح Google Chrome أو Microsoft Edge المثبّت بالفعل على جهازك.</p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button type="button" class="faq-q">
-            <span>كيف أحصل على التحديثات الجديدة؟</span>
-            <span class="faq-arrow">▾</span>
-          </button>
-          <div class="faq-a">
-            <p>يبحث البرنامج تلقائياً عن أي إصدار أحدث، وعند توفر تحديث يظهر لك إشعار بالمزايا الجديدة مع زر تحميل مباشر، مع الحفاظ على اشتراكك وإعداداتك كما هي.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Final CTA & Contact -->
-  <section class="section" id="contact">
-    <div class="container">
-      <div class="cta-banner">
-        <div class="cta-text">
-          <h2>جاهز لتوفير وقتك ومجهودك في الامتحانات القادمة؟</h2>
-          <p>حمّل <strong>MoodleMate</strong> الآن وجرّب رفع أول امتحانين مجاناً، وتواصل معنا في أي وقت لأي استفسار أو لباقات الأقسام.</p>
-          <div class="cta-buttons">
-            <a href="https://github.com/youssef1232004/MoodleMate/releases/latest" class="btn btn-success btn-lg download-link">
-              ⬇ تحميل وتجربة مجانية الآن
-            </a>
-            <a href="https://wa.me/201158259889" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-lg whatsapp-link">
-              💬 تواصل عبر واتساب
-            </a>
-            <button type="button" class="btn btn-outline-light btn-lg share-trigger">
-              📤 مشاركة الموقع
-            </button>
-          </div>
-        </div>
-
-        <div class="contact-card">
-          <h3>الدعم الفني والتواصل</h3>
-          <div class="contact-row">
-            <span class="c-icon">💬</span>
-            <div>
-              <small>واتساب الدعم</small>
-              <a href="https://wa.me/201158259889" target="_blank" rel="noopener noreferrer" class="whatsapp-link" dir="ltr">01158259889</a>
-            </div>
-          </div>
-          <div class="contact-row">
-            <span class="c-icon">📧</span>
-            <div>
-              <small>البريد الإلكتروني الرسمي</small>
-              <a href="mailto:support@moodlemate.app">support@moodlemate.app</a>
+            <div class="trust-item">
+              <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+              <span>مخصص لمنصة جامعة أسوان (عربي وإنجليزي)</span>
             </div>
           </div>
         </div>
+      </section>
+
+      <!-- 3. Side-by-Side Comparison Section (#F8FAFC) -->
+      <section class="section section-stone bordered-y" id="comparison">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-kicker">لماذا MoodleMate؟</span>
+            <h2>فرق حقيقي في الوقت والمجهود — من أول امتحان</h2>
+            <p>قارن بنفسك بين ما يستغرقه رفع امتحان واحد بالطريقة التقليدية، وبين إنجازه عبر MoodleMate في وقت الميدتيرم.</p>
+          </div>
+
+          <div class="compare-grid">
+            <!-- Manual Moodle -->
+            <article class="compare-card">
+              <header class="compare-head">
+                <span class="compare-eyebrow">الطريقة التقليدية</span>
+                <h3>الرفع اليدوي على المنصة</h3>
+                <span class="compare-time bad">10 – 15 دقيقة لكل امتحان</span>
+              </header>
+              <ul class="compare-list">
+                <li>
+                  <svg class="list-ico crimson" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"></path></svg>
+                  <span>تنقّل مرهق بين 4 إلى 5 صفحات مختلفة لضبط امتحان واحد فقط.</span>
+                </li>
+                <li>
+                  <svg class="list-ico crimson" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"></path></svg>
+                  <span>وقت طويل يضيع في تنسيق ملفات Word وPDF — وأي مسافة زائدة ترفض الملف بالكامل.</span>
+                </li>
+                <li>
+                  <svg class="list-ico crimson" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"></path></svg>
+                  <span>أخطاء شائعة تتكرر مع الضغط مثل نسيان تفعيل إعداد في الامتحان.</span>
+                </li>
+                <li>
+                  <svg class="list-ico crimson" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"></path></svg>
+                  <span>تعديل متعب وبطيء عند تغيير بيانات أو استبدال أسئلة امتحان سابق.</span>
+                </li>
+                <li>
+                  <svg class="list-ico crimson" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"></path></svg>
+                  <span>تراكم الأسئلة المكررة في بنك الأسئلة وصعوبة فرزها أو حذفها.</span>
+                </li>
+              </ul>
+            </article>
+
+            <!-- With MoodleMate -->
+            <article class="compare-card compare-featured">
+              <header class="compare-head">
+                <div class="compare-top-row">
+                  <span class="compare-eyebrow primary">الأتمتة الذكية</span>
+                  <span class="compare-badge">توفير أكثر من 85% من الوقت</span>
+                </div>
+                <h3>باستخدام MoodleMate</h3>
+                <span class="compare-time good">دقيقة إلى دقيقتين لكل امتحان</span>
+              </header>
+              <ul class="compare-list strong-text">
+                <li>
+                  <svg class="list-ico forest" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg>
+                  <span>شاشة عربية واحدة منظمة تضبط المواعيد والدرجات وشروط الإكمال تلقائياً.</span>
+                </li>
+                <li>
+                  <svg class="list-ico forest" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg>
+                  <span>تحويل ذكي لملفات Word وPDF إلى أسئلة جاهزة للرفع، مع فحص وإصلاح فوري لأي خطأ في التنسيق.</span>
+                </li>
+                <li>
+                  <svg class="list-ico forest" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg>
+                  <span>أمان ودقة كاملة: شاشة تأكيد واضحة باسم المادة وكل التفاصيل قبل الضغط على رفع.</span>
+                </li>
+                <li>
+                  <svg class="list-ico forest" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg>
+                  <span>تعديل الامتحانات السابقة أو استبدال الأسئلة بالكامل بسهولة وأمان.</span>
+                </li>
+                <li>
+                  <svg class="list-ico forest" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg>
+                  <span>كشف وحذف الأسئلة المكررة بضغطة زر، وإدارة كاملة لبنك الأسئلة من مكان واحد.</span>
+                </li>
+              </ul>
+            </article>
+          </div>
+
+          <!-- 3 Metric Blocks -->
+          <div class="stats-strip">
+            <div class="stat-box">
+              <div class="stat-top">
+                <strong>~10 دقائق فقط</strong>
+                <span class="stat-mono primary">85%+</span>
+              </div>
+              <span class="stat-desc">لرفع 5 امتحانات كاملة بدلاً من أكثر من ساعة يدوياً.</span>
+            </div>
+            <div class="stat-box">
+              <div class="stat-top">
+                <strong>أقل من دقيقة</strong>
+                <span class="stat-mono primary">&lt; 60s</span>
+              </div>
+              <span class="stat-desc">لتنظيف بنك الأسئلة من المكرر أو تعديل امتحان سابق.</span>
+            </div>
+            <div class="stat-box">
+              <div class="stat-top">
+                <strong>0 أخطاء</strong>
+                <span class="stat-mono forest">100%</span>
+              </div>
+              <span class="stat-desc">في المواعيد والدرجات والترتيب العشوائي وشروط الإكمال.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Features Grid (#FFFFFF) -->
+      <section class="section" id="features">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-kicker">لماذا يعتمد عليه أعضاء هيئة التدريس؟</span>
+            <h2>سرعة، أمان، وذكاء اصطناعي — في برنامج واحد سهل الاستخدام</h2>
+            <p>كل أدوات إدارة الامتحانات وبنك الأسئلة مصممة بوضوح وبساطة لتنجز عملك في دقائق دون أي تعقيد.</p>
+          </div>
+
+          <div class="features-grid">
+            <article class="feature-card">
+              <div class="feature-head">
+                <span class="feature-num">01</span>
+                <span class="feature-ico" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg>
+                </span>
+              </div>
+              <h3>تحويل وإصلاح الأسئلة بالذكاء الاصطناعي</h3>
+              <p>اختر ملف Word أو PDF، وسيحوّله البرنامج إلى صيغة جاهزة للرفع على المنصة، مع مراجعة فورية وتصحيح تلقائي لأي خطأ في الترقيم أو الإجابات قبل الرفع.</p>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-head">
+                <span class="feature-num">02</span>
+                <span class="feature-ico" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                </span>
+              </div>
+              <h3>أمان كامل لحسابك وأسئلة امتحاناتك</h3>
+              <p>تسجيل الدخول يتم داخل متصفح Chrome أو Edge الرسمي دون طلب أو حفظ كلمة مرورك نهائياً. كما تتم عمليات الرفع وإدارة الأسئلة محلياً من جهازك مباشرة إلى منصة الجامعة، ولا نحتفظ بأي نسخة من أسئلة امتحاناتك على الإطلاق.</p>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-head">
+                <span class="feature-num">03</span>
+                <span class="feature-ico" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                </span>
+              </div>
+              <h3>إنشاء وضبط الامتحان بضغطة زر</h3>
+              <p>اضبط مواعيد الفتح والإغلاق والمدة والدرجة النهائية ودرجة النجاح والترتيب العشوائي وإعدادات الإكمال من شاشة واحدة، ويتولى البرنامج تنفيذ كل الخطوات على المنصة تلقائياً.</p>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-head">
+                <span class="feature-num">04</span>
+                <span class="feature-ico" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg>
+                </span>
+              </div>
+              <h3>إدارة شاملة لبنك الأسئلة</h3>
+              <p>استعرض كل أسئلة المادة، صنفّها حسب النوع (اختيار من متعدد أو صح وخطأ)، عاين الأسئلة داخل البرنامج، وأضف أو عدّل أي سؤال مباشرة بسهولة.</p>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-head">
+                <span class="feature-num">05</span>
+                <span class="feature-ico" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 18h1.4c1.3 0 2.5-.6 3.3-1.7l6.1-8.6c.7-1.1 2-1.7 3.3-1.7H22"/><path d="m18 2 4 4-4 4"/><path d="M2 6h1.9c1.5 0 2.9.9 3.6 2.2"/><path d="M22 18h-5.9c-1.3 0-2.6-.7-3.3-1.8l-.5-.8"/><path d="m18 14 4 4-4 4"/></svg>
+                </span>
+              </div>
+              <h3>تنظيف المكرر وسحب عشوائي ذكي</h3>
+              <p>يكتشف البرنامج الأسئلة المكررة بدقة عالية ويحذفها دفعة واحدة، كما يتيح لك سحب عدد عشوائي من بنك الأسئلة ومراجعته قبل إضافته للامتحان.</p>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-head">
+                <span class="feature-num">06</span>
+                <span class="feature-ico" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+                </span>
+              </div>
+              <h3>تعديل سهل وحماية للامتحانات الجارية</h3>
+              <p>افتح أي امتحان سابق لتعديل بياناته أو استبدال أسئلته بسهولة، أو أضف أسئلة جديدة مع إعادة توزيع الدرجات تلقائياً. كما يحميك البرنامج تلقائياً من تعديل أي امتحان بدأ الطلاب في حله بالفعل.</p>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-head">
+                <span class="feature-num">07</span>
+                <span class="feature-ico" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+                </span>
+              </div>
+              <h3>تصدير مرن للأسئلة</h3>
+              <p>بدلاً من تصدير بنك الأسئلة بالكامل، يمكنك تحديد أسئلة معينة فقط وتصديرها في ملف جاهز للاحتفاظ بنسخة احتياطية أو استخدامها لاحقاً.</p>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-head">
+                <span class="feature-num">08</span>
+                <span class="feature-ico" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="m9 12 2 2 4-4"/></svg>
+                </span>
+              </div>
+              <h3>حماية ضد الأخطاء البشرية</h3>
+              <p>بحث ذكي وسريع في جميع مقرراتك بالاسم الكامل دون اختصار، وشاشة تأكيد نهائية تعرض كل بيانات الامتحان قبل الرفع لضمان دقة كل خطوة.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. How It Works (#FFFFFF with top divider) -->
+      <section class="section bordered-top" id="how-it-works">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-kicker">بداية سريعة في 3 خطوات</span>
+            <h2>ابدأ في 3 خطوات — بدون أي خطوات معقدة</h2>
+          </div>
+
+          <div class="steps-grid">
+            <div class="step-card">
+              <span class="step-num">01</span>
+              <h3>حمّل وثبّت البرنامج</h3>
+              <p>نزّل ملف التثبيت وثبّته بضغطتين في ثوانٍ، ليكون جاهزاً للعمل فوراً على جهازك.</p>
+            </div>
+            <div class="step-card">
+              <span class="step-num">02</span>
+              <h3>سجّل دخولك واختر المادة</h3>
+              <p>اضغط «فتح المنصة وتسجيل الدخول» بحسابك المعتاد في المتصفح، وستظهر كل موادك تلقائياً للبحث والاختيار الفوري.</p>
+            </div>
+            <div class="step-card">
+              <span class="step-num">03</span>
+              <h3>أضف الأسئلة واضغط رفع</h3>
+              <p>حوّل ملفك بالذكاء الاصطناعي أو اختر من بنك الأسئلة، راجع شاشة التأكيد النهائية، واترك <strong>MoodleMate</strong> ينجز الباقي في ثوانٍ.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Pricing Section (#F8FAFC) -->
+      <section class="section section-stone bordered-y" id="pricing">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-kicker">الباقات والأسعار — عرض الإطلاق</span>
+            <h2>جرّب بنفسك أولاً — واشترك بسعر الإطلاق</h2>
+          </div>
+
+          <!-- Free Trial Notice Banner -->
+          <div class="trial-banner">
+            <svg class="ico-lg primary shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4M12 8h.01"></path>
+            </svg>
+            <p>
+              <strong>تجربة مجانية كاملة:</strong> ارفع <strong>امتحانين كاملين مجاناً</strong> بكامل مميزات البرنامج (الذكاء الاصطناعي، بنك الأسئلة، والرفع التلقائي) قبل الاشتراك.
+            </p>
+          </div>
+
+          <!-- 3 Pricing Cards -->
+          <div class="pricing-grid">
+            <!-- Plan 1: Semester -->
+            <article class="pricing-card">
+              <div class="plan-body">
+                <header class="plan-top">
+                  <span class="plan-badge sand">عرض الإطلاق للفصل الحالي</span>
+                  <h3>الفصل الدراسي</h3>
+                  <div class="plan-price-row">
+                    <span class="price-main"><strong>200</strong> جنيه</span>
+                    <span class="price-old">250 ج</span>
+                  </div>
+                  <span class="price-period">/ للفصل الدراسي (4 شهور)</span>
+                </header>
+                <ul class="plan-features">
+                  <li>
+                    <svg class="list-ico-sm forest" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg>
+                    <span>حساب Moodle واحد</span>
+                  </li>
+                  <li>
+                    <svg class="list-ico-sm forest" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg>
+                    <span>يعمل على جهازين بحد أقصى</span>
+                  </li>
+                  <li>
+                    <svg class="list-ico-sm forest" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg>
+                    <span>جميع مميزات الرفع والتعديل وبنك الأسئلة والذكاء الاصطناعي</span>
+                  </li>
+                  <li>
+                    <svg class="list-ico-sm forest" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg>
+                    <span>تحديثات تلقائية مجانية طوال فترة الاشتراك</span>
+                  </li>
+                </ul>
+              </div>
+              <a href="https://github.com/youssef1232004/MoodleMate/releases/latest" class="btn btn-surface btn-lg plan-cta download-link">
+                ابدأ التجربة المجانية
+              </a>
+            </article>
+
+            <!-- Plan 2: Annual (Featured) -->
+            <article class="pricing-card featured">
+              <div class="plan-body">
+                <header class="plan-top">
+                  <span class="plan-badge sand">الأكثر توفيراً — عرض الإطلاق</span>
+                  <h3>الباقة السنوية</h3>
+                  <div class="plan-price-row">
+                    <span class="price-main"><strong>300</strong> جنيه</span>
+                    <span class="price-old">400 ج</span>
+                  </div>
+                  <span class="price-period">/ للسنة الكاملة (12 شهر)</span>
+                  <p class="plan-saving">وفّر 100 جنيه + شاملة الفصل الصيفي</p>
+                </header>
+                <ul class="plan-features strong-text">
+                  <li>
+                    <svg class="list-ico-sm forest" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg>
+                    <span>حساب Moodle واحد</span>
+                  </li>
+                  <li>
+                    <svg class="list-ico-sm forest" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg>
+                    <span>يعمل على جهازين بحد أقصى</span>
+                  </li>
+                  <li>
+                    <svg class="list-ico-sm forest" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg>
+                    <span>جميع المميزات والتحديثات التلقائية طوال العام</span>
+                  </li>
+                </ul>
+              </div>
+              <a href="https://github.com/youssef1232004/MoodleMate/releases/latest" class="btn btn-emerald btn-lg plan-cta download-link">
+                ابدأ التجربة المجانية
+              </a>
+            </article>
+
+            <!-- Plan 3: Department -->
+            <article class="pricing-card">
+              <div class="plan-body">
+                <header class="plan-top">
+                  <span class="plan-badge stone">للأقسام وأعضاء هيئة التدريس</span>
+                  <h3>باقة القسم</h3>
+                  <div class="plan-price-row">
+                    <span class="price-custom">سعر مخصص</span>
+                  </div>
+                  <span class="price-period">حسب عدد الحسابات</span>
+                </header>
+                <ul class="plan-features">
+                  <li>
+                    <svg class="list-ico-sm forest" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg>
+                    <span>مصممة لرفع امتحانات عدة دكاترة داخل القسم بسهولة</span>
+                  </li>
+                  <li>
+                    <svg class="list-ico-sm forest" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg>
+                    <span>إمكانية ربط عدة حسابات Moodle بخصم خاص</span>
+                  </li>
+                  <li>
+                    <svg class="list-ico-sm forest" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg>
+                    <span>أولوية في الدعم الفني والتفعيل</span>
+                  </li>
+                </ul>
+              </div>
+              <a href="https://wa.me/201158259889?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A8%D8%A7%D9%82%D8%A9%20%D8%A7%D9%84%D9%82%D8%B3%D9%85%20%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20MoodleMate" target="_blank" rel="noopener noreferrer" class="btn btn-surface btn-lg plan-cta whatsapp-link">
+                تواصل معنا عبر واتساب
+              </a>
+            </article>
+          </div>
+
+          <!-- 3-Item Payment, Activation & Guarantee Trust Strip -->
+          <div class="pricing-notes">
+            <div class="pricing-note-card">
+              <svg class="ico-md shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="5" width="20" height="14" rx="2"></rect><path d="M2 10h20"></path>
+              </svg>
+              <div>
+                <h4>دفع سهل وآمن من داخل البرنامج</h4>
+                <p>عبر <strong>InstaPay</strong> أو <strong>المحافظ الإلكترونية</strong> (فودافون كاش وغيرها) برفع صورة الإيصال مباشرة.</p>
+              </div>
+            </div>
+            <div class="pricing-note-card">
+              <svg class="ico-md shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path>
+              </svg>
+              <div>
+                <h4>تفعيل سريع</h4>
+                <p>يتم التفعيل غالباً في <strong>نفس اليوم</strong> (وبحد أقصى خلال 3 أيام عمل) ويصلك إشعار فوري على بريدك الإلكتروني.</p>
+              </div>
+            </div>
+            <div class="pricing-note-card">
+              <svg class="ico-md shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+              <div>
+                <h4>ضمان راحة البال</h4>
+                <p>جرّب امتحانين مجاناً أولاً لتتأكد بنفسك، وبعد الاشتراك نضمن لك استرداد كامل المبلغ في حال وجود أي مشكلة من طرفنا تمنع تشغيل البرنامج ولم نتمكن من حلها.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. Roadmap Section (#FFFFFF) -->
+      <section class="section" id="roadmap">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-kicker">قريباً في التحديثات القادمة</span>
+            <h2>يتطور باستمرار لخدمة عملك الأكاديمي</h2>
+            <p>هدفنا أن يكون <strong>MoodleMate</strong> مساعدك اليومي الشامل على منصة جامعة أسوان:</p>
+          </div>
+
+          <div class="roadmap-grid">
+            <article class="roadmap-card">
+              <span class="plan-badge stone">قريباً</span>
+              <h3>استيراد ملفات Word التي تحتوي على صور داخل الأسئلة</h3>
+              <p>قراءة ملف الامتحان بالكامل مع <strong>ربط كل صورة بسؤالها المحدد بدقة</strong>، وشاشة معاينة لمراجعة كل سؤال وصورته والتأكد من التطابق قبل الرفع دفعة واحدة — بشكل منظم ومضبوط تماماً.</p>
+            </article>
+            <article class="roadmap-card">
+              <span class="plan-badge stone">قريباً</span>
+              <h3>رفع وإدارة التكليفات (Assignments)</h3>
+              <p>إنشاء وضبط مواعيد تسليم ودرجات التكليفات بسرعة فائقة.</p>
+            </article>
+            <article class="roadmap-card">
+              <span class="plan-badge stone">قريباً</span>
+              <h3>رفع الكتب والمحاضرات</h3>
+              <p>تنظيم ورفع ملفات المقررات داخل أقسام المادة بضغطة زر.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. FAQ Accordion (#F8FAFC) -->
+      <section class="section section-stone bordered-y" id="faq">
+        <div class="container faq-container">
+          <div class="section-header">
+            <span class="section-kicker">الأسئلة الشائعة</span>
+            <h2>إجابات واضحة على أكثر الأسئلة تكراراً</h2>
+          </div>
+
+          <div class="faq-list">
+            <div class="faq-item open">
+              <button type="button" class="faq-q" aria-expanded="true">
+                <span>هل حسابي وأسئلة امتحاناتي في أمان تام؟</span>
+                <span class="faq-toggle-ico" aria-hidden="true">
+                  <svg class="ico-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg>
+                  <svg class="ico-minus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M5 12h14"></path></svg>
+                </span>
+              </button>
+              <div class="faq-a">
+                <p>نعم 100%. تسجيل الدخول يتم داخل نافذة متصفح Chrome أو Edge الرسمية مباشرة، ولا يطلب البرنامج كلمة مرورك ولا يحفظها أبداً. كما أن جميع ملفاتك وعمليات الرفع تتم محلياً من جهازك مباشرة إلى منصة الجامعة، ولا نحتفظ بأي نسخة من أسئلة امتحاناتك على الإطلاق.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-q" aria-expanded="false">
+                <span>هل يعمل البرنامج على منصة جامعة أسوان؟</span>
+                <span class="faq-toggle-ico" aria-hidden="true">
+                  <svg class="ico-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg>
+                  <svg class="ico-minus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M5 12h14"></path></svg>
+                </span>
+              </button>
+              <div class="faq-a">
+                <p>نعم، <strong>MoodleMate</strong> مصمم ومُجرّب بالكامل خصيصاً لمنصة التعليم الإلكتروني بجامعة أسوان (<code>elc.aswu.edu.eg</code>)، ويعمل بكفاءة سواء كانت واجهة حسابك باللغة العربية أو الإنجليزية.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-q" aria-expanded="false">
+                <span>كيف تعمل ميزة تحويل الأسئلة بالذكاء الاصطناعي؟</span>
+                <span class="faq-toggle-ico" aria-hidden="true">
+                  <svg class="ico-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg>
+                  <svg class="ico-minus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M5 12h14"></path></svg>
+                </span>
+              </button>
+              <div class="faq-a">
+                <p>بمجرد اختيار ملف Word أو PDF أو لصق الأسئلة، يقوم البرنامج بتحويلها وتنسيقها تلقائياً بالذكاء الاصطناعي، مع فحص فوري يكتشف ويصلح أخطاء الترقيم أو الإجابات قبل الرفع لتجنب رفض المنصة للملف.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-q" aria-expanded="false">
+                <span>كيف أجرّب البرنامج، وكيف يتم الدفع والتفعيل؟</span>
+                <span class="faq-toggle-ico" aria-hidden="true">
+                  <svg class="ico-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg>
+                  <svg class="ico-minus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M5 12h14"></path></svg>
+                </span>
+              </button>
+              <div class="faq-a">
+                <p>يمكنك تحميل البرنامج ورفع <strong>امتحانين كاملين مجاناً</strong> بكامل المميزات. وعند رغبتك في الاشتراك، تختار الباقة من داخل البرنامج وتحوّل عبر <strong>InstaPay</strong> أو <strong>المحافظ الإلكترونية</strong> وترفع صورة الإيصال؛ ويتم التفعيل غالباً في نفس اليوم (وبحد أقصى 3 أيام عمل) مع إشعار فوري على بريدك الإلكتروني.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-q" aria-expanded="false">
+                <span>ما هي متطلبات تشغيل البرنامج؟</span>
+                <span class="faq-toggle-ico" aria-hidden="true">
+                  <svg class="ico-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg>
+                  <svg class="ico-minus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M5 12h14"></path></svg>
+                </span>
+              </button>
+              <div class="faq-a">
+                <p>يعمل البرنامج على أجهزة الكمبيوتر بنظام <strong>Windows 10 أو Windows 11</strong> مع وجود متصفح Google Chrome أو Microsoft Edge المثبّت بالفعل على جهازك.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-q" aria-expanded="false">
+                <span>كيف أحصل على التحديثات الجديدة؟</span>
+                <span class="faq-toggle-ico" aria-hidden="true">
+                  <svg class="ico-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg>
+                  <svg class="ico-minus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M5 12h14"></path></svg>
+                </span>
+              </button>
+              <div class="faq-a">
+                <p>يبحث البرنامج تلقائياً عن أي إصدار أحدث، وعند توفر تحديث يظهر لك إشعار بالمزايا الجديدة مع زر تحميل مباشر، مع الحفاظ على اشتراكك وإعداداتك كما هي.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 10. Final CTA & Contact Block (#FFFFFF -> #22293B Card) -->
+      <section class="section" id="contact">
+        <div class="container">
+          <div class="cta-banner">
+            <div class="cta-text">
+              <h2>جاهز لتوفير وقتك ومجهودك في الامتحانات القادمة؟</h2>
+              <p>حمّل <strong>MoodleMate</strong> الآن وجرّب رفع أول امتحانين مجاناً، وتواصل معنا في أي وقت لأي استفسار أو لباقات الأقسام.</p>
+              <div class="cta-buttons">
+                <a href="https://github.com/youssef1232004/MoodleMate/releases/latest" class="btn btn-emerald btn-lg download-link">
+                  <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"></path>
+                  </svg>
+                  <span>تحميل وتجربة مجانية الآن</span>
+                </a>
+                <a href="https://wa.me/201158259889" target="_blank" rel="noopener noreferrer" class="btn btn-nav-ghost btn-lg whatsapp-link">
+                  <span>تواصل عبر واتساب</span>
+                </a>
+                <button type="button" class="btn btn-nav-ghost btn-lg share-trigger">
+                  <span>مشاركة الموقع</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <h3>الدعم الفني والتواصل</h3>
+              <div class="contact-row">
+                <span class="c-icon" aria-hidden="true">
+                  <svg class="ico-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                  </svg>
+                </span>
+                <div>
+                  <small>واتساب الدعم</small>
+                  <a href="https://wa.me/201158259889" target="_blank" rel="noopener noreferrer" class="whatsapp-link mono-val" dir="ltr">01158259889</a>
+                </div>
+              </div>
+              <div class="contact-row">
+                <span class="c-icon" aria-hidden="true">
+                  <svg class="ico-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                  </svg>
+                </span>
+                <div>
+                  <small>البريد الإلكتروني الرسمي</small>
+                  <a href="mailto:support@moodlemate.app" class="mono-val" dir="ltr">support@moodlemate.app</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Minimal Footer -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <img src="assets/logo.png" alt="MoodleMate" class="footer-logo" />
+          <span><strong>MoodleMate</strong> — مساعدك الذكي لإدارة امتحانات منصة جامعة أسوان • Windows 10 / 11</span>
+        </div>
+        <div class="footer-links">
+          <a href="https://wa.me/201158259889" target="_blank" rel="noopener noreferrer" class="mono-val" dir="ltr">01158259889</a>
+          <a href="mailto:support@moodlemate.app" class="mono-val" dir="ltr">support@moodlemate.app</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Stitch-Style Screenshot Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" aria-hidden="true">
+    <div class="lightbox-dialog">
+      <div class="lightbox-bar">
+        <span id="lightbox-title" class="lightbox-title">معاينة شاشة البرنامج</span>
+        <button type="button" class="lightbox-close" id="lightbox-close" aria-label="إغلاق المعاينة">
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <div class="lightbox-body">
+        <img src="" alt="معاينة مكبّرة" id="lightbox-img" />
       </div>
     </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container footer-inner">
-      <div class="footer-brand">
-        <img src="assets/logo.png" alt="MoodleMate" class="footer-logo" />
-        <span><strong>MoodleMate</strong> — مساعدك الذكي لإدارة امتحانات منصة جامعة أسوان • Windows 10 / 11</span>
-      </div>
-      <div class="footer-links">
-        <a href="mailto:support@moodlemate.app">support@moodlemate.app</a>
-      </div>
-    </div>
-  </footer>
-
-  <!-- Lightbox Zoom Modal -->
-  <div class="lightbox" id="lightbox" aria-hidden="true">
-    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="إغلاق">✕</button>
-    <img src="" alt="معاينة مكبّرة" id="lightbox-img" />
   </div>
 
   <!-- Toast Notification -->
