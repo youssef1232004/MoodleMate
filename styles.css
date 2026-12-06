@@ -31,7 +31,7 @@ html {
 }
 
 body {
-  font-family: "Cairo", "Segoe UI", Tahoma, sans-serif;
+  font-family: "IBM Plex Sans Arabic", "Segoe UI", Tahoma, sans-serif;
   color: var(--text);
   background: var(--bg);
   line-height: 1.75;
@@ -40,7 +40,7 @@ body {
 }
 
 code {
-  font-family: Consolas, monospace;
+  font-family: "IBM Plex Mono", Consolas, monospace;
   background: rgba(37, 99, 235, 0.08);
   color: var(--primary);
   padding: 2px 7px;
@@ -48,6 +48,18 @@ code {
   font-size: 0.9em;
   direction: ltr;
   display: inline-block;
+}
+
+/* Tabular monospace metrics & numeric indices */
+.brand-badge,
+.step-num,
+.price-old,
+.price-current strong,
+.stat-box strong,
+.compare-time,
+.contact-row a.whatsapp-link {
+  font-family: "IBM Plex Mono", "IBM Plex Sans Arabic", monospace;
+  font-variant-numeric: tabular-nums;
 }
 
 a {
@@ -840,6 +852,7 @@ a {
 }
 
 .price-current.custom-price strong {
+  font-family: "IBM Plex Sans Arabic", "Segoe UI", Tahoma, sans-serif;
   font-size: 1.95rem;
   color: var(--primary);
 }

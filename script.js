@@ -154,7 +154,7 @@
         const sizeMB = Math.round(exeAsset.size / (1024 * 1024));
         const meta = document.getElementById("hero-file-meta");
         if (meta && sizeMB > 0) {
-          meta.textContent = `يعمل على Windows 10 و 11 • حجم خفيف ${sizeMB} MB • بدون بيانات دفع`;
+          meta.textContent = `يعمل على Windows 10 و 11 • حجم خفيف ${sizeMB} MB`;
         }
       }
     })
